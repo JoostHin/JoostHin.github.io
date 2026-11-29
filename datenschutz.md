@@ -5,9 +5,8 @@ Stand: 29. November 2026
 ## 1. Verantwortlicher
 
 Joost Hinrichs
-<STRASSE HAUSNUMMER>
-<PLZ ORT>, Deutschland
-E-Mail: <KONTAKT-E-MAIL>
+Deutschland
+E-Mail: joosthinrichs@gmail.com
 
 ## 2. Worum es geht
 
